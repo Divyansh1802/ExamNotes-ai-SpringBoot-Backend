@@ -69,7 +69,7 @@ public class UsersController {
                 .httpOnly(true)
                 .path("/")
                 .maxAge(0)
-                .secure(false)
+                .secure(true)
                 .build();
 
         return ResponseEntity.ok()
