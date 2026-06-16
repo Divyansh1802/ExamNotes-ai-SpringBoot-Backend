@@ -20,7 +20,7 @@ public class NotifyService {
     private final UsersRepository usersRepository;
     private final BCryptPasswordEncoder passwordEncoder;
 
-    @Value("${spring.mail.username}")
+    @Value("${mail}")
     private String sender;
 
     public void send(String email) throws Exception {
