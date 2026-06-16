@@ -38,7 +38,7 @@ public class UsersController {
             cookie.setHttpOnly(true);
             cookie.setPath("/");
             cookie.setMaxAge(7*24*60*60);
-            cookie.setSecure(false);
+            cookie.setSecure(true);
             response.addCookie(cookie);
 
             return ResponseEntity.ok(new AIResponse("logged in successfully", null));
