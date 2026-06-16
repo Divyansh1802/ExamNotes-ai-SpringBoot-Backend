@@ -50,7 +50,7 @@ public class OAuth2SuccessHandler implements AuthenticationSuccessHandler {
 
         response.addCookie(cookie);
 
-        response.sendRedirect("http://localhost:3000/");
+        response.sendRedirect("https://examnotes-ai-frontend.onrender.com/");
 
     }
 }
