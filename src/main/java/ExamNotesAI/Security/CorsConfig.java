@@ -16,7 +16,7 @@ public class CorsConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-                List.of("http://localhost:3000")
+                List.of("https://examnotes-ai-frontend.onrender.com")
         );
         configuration.setAllowedMethods(
                 List.of("GET", "POST")
